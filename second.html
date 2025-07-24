@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr><td><label>Select country</td></label>
+            <td><select >
+                <option>India</option>
+                <option >Pakistaan</option>
+                <option >China</option>
+                <option >Newzeland</option>
+            </select></td>
+        </tr>
+        <tr>
+          <td>  <label >Select device</label></td>
+          <td>
+            <select >
+            <optgroup><label >Laptop manufacturer</label>
+                <option value="hp">Hp</option>
+                <option value="dell">Dell</option>
+                <option value="lenovo">Lenovo</option>
+                <option value="acer">Acer</option>
+                <option value="msi">Msi</option>
+            </optgroup>
+            <optgroup><label>Select Mobile Phone</label>
+                <option value="samsung">Samsung</option>
+                <option value="vivo">Vivo</option>
+                <option value="oppo">Oppo</option>
+                <option value="redmi">Redmi</option>
+                <option value="Moto">Motorola</option>
+            </optgroup>
+            </select>
+           
+            
+          </td>
+
+        </tr>
+        <tr>
+            <td><label>Choose your favourite language</label></td>
+            <td><input type="radio"name="fav_language"id="html">Html</td>
+             </tr>
+             <tr>
+            <td></td><td><input type="radio"name="fav_language"id="css">Css</td> 
+        </tr>
+         <tr>    <td></td><td><input type="radio"name="fav_language"id=" java script">Java script</td></tr>
+
+       
+    </table>
+    <tr>
+    <input  type="button"onclick="alert('Button clicked')"value="click here ">
+    <input  type="button"onclick="alert('Danger logout immediately')"value="click here">
+    </tr>
+    <tr> <td> <label >select color</label></td>
+        <td><input type="color"></td>
+    </tr>
+    <br>
+    <tr>
+        <td><label for="birthday">Birthdate</label></td>
+        <td><input type="date" id="birthday"name="birthday"></td>
+    </tr>
+    <tr>
+        <input type="button" onclick="alert('Button clicked')" value="click button">
+    </tr>
+    <br>
+    <tr>
+        <label for="datemax">Enter a date before 2000</label>
+        <input type="date"max="2000-01-01" id="datemax"type="datemax">
+    </tr>
+    <br>
+    <tr>
+        <td>
+        <label for="datemin">Enter a dateafter 2006 </label>
+        </td>
+        <td><input type="date"id="datemin"min="2006-01-01"name="datemin"></td>
+    </tr>
+    <form >
+        <label for="datetime">Enter the date and time</label>
+        <input type="datetime-local"id="datetime"name="datetime">
+    </form>
+    <label for="email">Enter your email id</label>
+    <input type="email"id="email"name="email">
+    <br><label for="file">Upload your file</label>
+    <input type="file"id="file"name="file">
+    <br>
+    <label for="hiddenfiles"></label>
+    <input type="hidden"id="hid"name="12125252">
+    <br>
+    <table>
+        <tr> <td><label for="monthyear">To select a month and year</label> </td>
+       <td> <input type="month" id="bmonth"name="bmonth"></td> </tr>
+       <tr>
+       <td> <label for="quantity">quantity between two numbers</label></td>
+       <td><input type="number" id="quantity"name="quanitiy"min="40"max="100"></td>
+
+       </tr>
+
+    </table>
+
+
+</body>
+</html>

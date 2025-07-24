@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Form</title>
+</head>
+<body style="background-color: beige">
+    <h1 style="color: red; padding-bottom: 10px; font-family: cursive;font-size: 50px;border=1px">Form Using HTML</h1>
+    <table>
+        <tr>
+            <td>Select country</td>
+            <td>
+                <select>
+                    <option>India</option>
+                    <option>Pakistan</option>
+                    <option>China</option>
+                    <option>New Zealand</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Select device</td>
+            <td>
+                <select>
+                    <optgroup label="Laptop manufacturer">
+                        <option value="hp">HP</option>
+                        <option value="dell">Dell</option>
+                        <option value="lenovo">Lenovo</option>
+                        <option value="acer">Acer</option>
+                        <option value="msi">MSI</option>
+                    </optgroup>
+                    <optgroup label="Mobile phone">
+                        <option value="samsung">Samsung</option>
+                        <option value="vivo">Vivo</option>
+                        <option value="oppo">Oppo</option>
+                        <option value="redmi">Redmi</option>
+                        <option value="moto">Motorola</option>
+                    </optgroup>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Choose your favourite language</td>
+            <td>
+                <input type="radio" name="fav_language"> HTML<br>
+                <input type="radio" name="fav_language"> CSS<br>
+                <input type="radio" name="fav_language"> JavaScript
+            </td>
+        </tr>
+        <tr>
+            <td>Select color</td>
+            <td><input type="color"></td>
+        </tr>
+        <tr>
+            <td>Birthdate</td>
+            <td><input type="date" name="birthday"></td>
+        </tr>
+        <tr>
+            <td>Date before 2000</td>
+            <td><input type="date" max="2000-01-01"></td>
+        </tr>
+        <tr>
+            <td>Date after 2006</td>
+            <td><input type="date" min="2006-01-01"></td>
+        </tr>
+        <tr>
+            <td>Date and Time</td>
+            <td><input type="datetime-local"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="email" name="email"></td>
+        </tr>
+        <tr>
+            <td>Upload file</td>
+            <td><input type="file" name="file"></td>
+        </tr>
+        <tr>
+            <td>Month and Year</td>
+            <td><input type="month" name="bmonth"></td>
+        </tr>
+        <tr>
+            <td>Quantity (40-100)</td>
+            <td><input type="number" name="quantity" min="40" max="100"></td>
+        </tr>
+
+        <tr>
+            <td>Actions</td>
+            <td>
+                <input type="button" onclick="alert('Button clicked')" value="Click here">
+                <input type="button" onclick="alert('Danger logout immediately')" value="Logout">
+                <input type="button" onclick="alert('Button clicked')" value="Click button">
+            </td>
+        </tr>
+
+    </table>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="name">Enter name</label>
+        <input type="text"id="name">
+        <br>
+        <label for="password">Enter passweord</label>
+        <input type="password"id="password">
+        <br>
+        <input type="button"name="click"onclick="alert('login successful')"value="login">
+    </fieldset>
+    <h1 style="color: red;text-align: center;font-size: 50px;padding-top: 20px;">
+
+    </h1>
+</body>
+</html>
